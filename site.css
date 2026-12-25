@@ -1,0 +1,41 @@
+/* LevelSix's public pages (privacy policy, account deletion), in the app's day and night palettes. */
+:root {
+  color-scheme: light dark;
+  --page: #F7F2EA;
+  --surface: #FFFFFF;
+  --line: #E2D6C4;
+  --ink: #1E140E;
+  --muted: #6B5646;
+  --link: #8A5D09;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #120D0A;
+    --surface: #1D1511;
+    --line: #3A2C23;
+    --ink: #F3EADF;
+    --muted: #B8A595;
+    --link: #F2B33D;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+.brand { font-weight: 800; letter-spacing: 0.12em; color: var(--link); margin: 0 0 0.5rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.5rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 0.5rem; }
+a { color: var(--link); }
+.muted { color: var(--muted); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.25rem 1.25rem;
+  margin: 1.5rem 0;
+}
+li { margin: 0.25rem 0; }
